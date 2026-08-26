@@ -17,6 +17,6 @@
         "@laravel/multiplex": "^0.4.1"
     },
     "dependencies": {
-        "lodash": "4.17.4"
+        "lodash": "^4.18.1"
     }
 }
